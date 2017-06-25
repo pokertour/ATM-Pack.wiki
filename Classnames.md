@@ -24,7 +24,7 @@ FR_Backpack_Gorod_CE_Ateam
 FR_Backpack_CE_Radio_Big  
 FR_Backpack_CE_Radio_small  
 
-##_Vehicles : _
+## _Vehicles :_
 ATM_CE_VBCI  
 ATM_CE_MORA  
 ATM_CE_KUMA  
@@ -35,7 +35,7 @@ ATM_CE_TEMPEST_CARGO_COVER
 
 
 # France Daguet : 
-## _Uniformes : _
+## _Uniformes :_
 FR_DA_Ateam_Uniform_Officer  
 FR_DA_Ateam_Uniform  
 FR_DA_Ateam_Uniform_Light  
