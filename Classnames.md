@@ -1,11 +1,11 @@
 # France CE : 
 ## _Uniformes : _
-FR_CE_Ateam_Uniform_Officer
-FR_CE_Ateam_Uniform
-FR_CE_Ateam_Uniform_Light
-FR_CE_Ateam_Plate_Carrier
-FR_CE_Ateam_Plate_Carrier_H
-FR_CE_Ateam_PlateCarrier_1
+FR_CE_Ateam_Uniform_Officer  
+FR_CE_Ateam_Uniform  
+FR_CE_Ateam_Uniform_Light  
+FR_CE_Ateam_Plate_Carrier  
+FR_CE_Ateam_Plate_Carrier_H  
+FR_CE_Ateam_PlateCarrier_1  
 FR_CE_Ateam_PlateCarrier_2
 FR_CE_Ateam_PlateCarrierSpec
 FR_CE_Ateam_PlateCarrierGL
